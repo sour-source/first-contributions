@@ -1,19 +1,15 @@
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
 - [Peculiar Faremi](https://github.com/Peculiar-Faremi) - So this is my first ever open-source contribution on github, more to come
--  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
+  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 [Yash kumar](https://github.com/yashkumar8218-pixel) - Hello Yash here.
-- [Jonathan Quinteros](https://github.com)
-- [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
 - [Shiva Shoja](https://github.com/shivashoja) - This is my first open-source contribution!
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
-- [Joyanta Ghosh](https://github.com/joyantaghosh) - Hi, I'm joyanta and this is my first contribution to open source.
-- [Krushil Modi](https://github.com/Krushilmodi1)
 - [Samiullah](https://github.com/Md-Samiullah01) - Hi, I'm Sami.
-- Srinitha Venkat
+ Srinitha Venkat
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
